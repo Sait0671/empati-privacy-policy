@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmPati - Gizlilik Politikası ve Kullanıcı Sözleşmesi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0D9488;
+            --primary-dark: #0F766E;
+            --primary-light: #CCFBF1;
+            --text-dark: #0F172A;
+            --text-muted: #64748B;
+            --bg-light: #F8FAFC;
+            --card-bg: #FFFFFF;
+            --border-color: #E2E8F0;
+            --danger: #EF4444;
+            --danger-light: #FEE2E2;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0F766E 0%, #0D9488 50%, #14B8A6 100%);
+            color: #FFFFFF;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .logo-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(8px);
+            padding: 8px 18px;
+            border-radius: 9999px;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .effective-date {
+            font-size: 14px;
+            color: #E6FFFA;
+            font-weight: 500;
+        }
+
+        main {
+            max-width: 900px;
+            margin: -30px auto 60px;
+            padding: 0 20px;
+        }
+
+        .content-card {
+            background-color: var(--card-bg);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.03);
+            border: 1px solid var(--border-color);
+            margin-bottom: 24px;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-top: 32px;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 2px solid var(--primary-light);
+            padding-bottom: 8px;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            color: #334155;
+            margin-bottom: 16px;
+            font-size: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 18px;
+            color: #334155;
+            font-size: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background-color: var(--primary-light);
+            border-left: 4px solid var(--primary);
+            padding: 16px 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 20px 0;
+            font-size: 14px;
+            color: var(--primary-dark);
+            font-weight: 500;
+        }
+
+        .danger-box {
+            background-color: var(--danger-light);
+            border-left: 4px solid var(--danger);
+            padding: 18px 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 20px 0;
+            font-size: 14px;
+            color: #991B1B;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+
+        .data-table th, .data-table td {
+            border: 1px solid var(--border-color);
+            padding: 12px 14px;
+            text-align: left;
+        }
+
+        .data-table th {
+            background-color: #F1F5F9;
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+        .data-table td {
+            color: #334155;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+            font-size: 13px;
+            border-top: 1px solid var(--border-color);
+            background-color: #FFFFFF;
+        }
+
+        .contact-pill {
+            display: inline-block;
+            background: #F1F5F9;
+            color: var(--primary-dark);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-family: monospace;
+        }
+
+        @media (max-width: 640px) {
+            header {
+                padding: 40px 16px;
+            }
+            h1 {
+                font-size: 26px;
+            }
+            .content-card {
+                padding: 24px 18px;
+                border-radius: 16px;
+            }
+            h2 {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo-badge">🐾 EmPati Mobil Uygulaması</div>
+            <h1>Gizlilik Politikası & Veri Güvenliği</h1>
+            <div class="effective-date">Son Güncelleme: 24 Ağustos 2026</div>
+        </div>
+    </header>
+
+    <main>
+        <div class="content-card">
+            
+            <h2>1. Giriş ve Genel Bakış</h2>
+            <p>
+                <strong>EmPati</strong> ("Uygulama"), sokak canlarımızın beslenme, sağlık, acil kurtarma ve kan bağışı koordinasyonunu sağlamak amacıyla geliştirilmiş topluluk tabanlı bir mobil platformdur.
+            </p>
+            <p>
+                Gizliliğiniz bizim için en üst düzeyde öneme sahiptir. Bu Gizlilik Politikası belgesi; 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), Avrupa Birliği Genel Veri Koruma Yönetmeliği (GDPR) ve <strong>Google Play Geliştirici Programı Politikaları</strong> uyarınca hangi verileri topladığımızı, bu verilerin nasıl işlendiğini, kimlerle paylaşıldığını ve verileriniz üzerindeki haklarınızı açıklar.
+            </p>
+
+            <h2>2. Toplanan Veriler ve Kullanım Amaçları</h2>
+            <p>EmPati, uygulamanın temel işlevlerini kusursuz şekilde sunabilmek adına aşağıdaki verileri işler:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Veri Türü</th>
+                        <th>Toplanma Amacı</th>
+                        <th>Zorunlu / İsteğe Bağlı</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Konum Verisi (Yaklaşık & Hassas)</strong></td>
+                        <td>Harita üzerinde en yakın besleme noktalarını, acil veteriner kliniklerini ve 10 km çaptaki acil kan/kurtarma çağrılarını listelemek.</td>
+                        <td>İsteğe Bağlı (Kullanıcı İznine Bağlı)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Hesap & Profil Bilgisi (Ad, E-posta, Profil Fotoğrafı)</strong></td>
+                        <td>Kullanıcı oturumu açma, topluluk etkileşimleri, rozet/puan sistemi ve hesap güvenliğini sağlama.</td>
+                        <td>Zorunlu (Oturum açma için)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Telefon Numarası</strong></td>
+                        <td>Yalnızca SMS doğrulama ve Pati Kan Bankası donör eşleşmelerinde acil iletişim kurulması.</td>
+                        <td>İsteğe Bağlı (Yalnızca Donör / SMS Doğrulamada)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Kullanıcı İçeriği (Fotoğraflar & Açıklamalar)</strong></td>
+                        <td>Besleme noktaları, mama/su durumu raporlaması ve acil kurtarma odalarına görsel kanıt ekleme.</td>
+                        <td>İsteğe Bağlı</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cihaz & Teşhis Bilgileri</strong></td>
+                        <td>Uygulama çökme raporları, performans analizleri ve hata ayıklama.</td>
+                        <td>Otomatik (Anonim)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="highlight-box">
+                🛡️ <strong>Konum Gizliliği Güvencesi:</strong> Kullanıcıların ev veya anlık kişisel adresleri asla diğer kullanıcılara açık olarak gösterilmez. Yalnızca kullanıcıların kamuya açık olarak eklediği "Sokak Besleme Noktaları" ve "Acil Kurtarma Çağrıları" haritada listelenir.
+            </div>
+
+            <h2>3. Üçüncü Taraf Hizmetleri ve SDK'lar</h2>
+            <p>Uygulamamız, güvenilir altyapı hizmetleri sunmak amacıyla sektör standardı üçüncü taraf servis sağlayıcıları ile entegre çalışmaktadır:</p>
+            <ul>
+                <li><strong>Google Haritalar Platformu (Google Maps SDK):</strong> Harita arayüzü, rota planlama ve nöbetçi veteriner konumlarının görselleştirilmesi.</li>
+                <li><strong>Google Firebase Authentication:</strong> Güvenli e-posta ve şifreli kimlik doğrulama.</li>
+                <li><strong>Google Cloud Firestore & Cloud Storage:</strong> Nokta verileri, kullanıcı profilleri ve moderasyon onaylı fotoğrafların şifrelenmiş olarak barındırılması.</li>
+                <li><strong>Firebase Cloud Messaging (FCM):</strong> Bölgenizdeki acil mama, kurtarma ve kan arayışı bildirimlerinin iletilmesi.</li>
+            </ul>
+
+            <h2>4. Veri Saklama ve Güvenlik</h2>
+            <p>
+                Kişisel verileriniz aktarım esnasında <strong>HTTPS / TLS 1.3</strong> protokolleri ve endüstri standardı modern şifreleme yöntemleriyle korunur. Veri tabanı erişimleri Firebase Güvenlik Kuralları ile sınırlandırılmış olup, yetkisiz erişimlere karşı sürekli denetlenmektedir.
+            </p>
+
+            <h2>5. Hesap ve Kişisel Verileri Kalıcı Silme (Google Play Zorunlu Şartı)</h2>
+            <p>
+                EmPati, kullanıcılarına verileri üzerinde tam kontrol hakkı tanır. Hesabınızı ve hesabınıza bağlı tüm verileri istediğiniz zaman kalıcı olarak silebilirsiniz.
+            </p>
+            
+            <div class="danger-box">
+                <strong>🗑️ Hesabınızı Uygulama İçinden Kalıcı Olarak Silme Adımları:</strong><br>
+                1. EmPati uygulamasını açın ve <strong>Profil</strong> sekmesine gidin.<br>
+                2. Sağ üstteki <strong>Menü (⋮)</strong> simgesine tıklayın ve <strong>Hesap Güvenliği</strong> alanına gelin.<br>
+                3. En altta yer alan kırmızı <strong>"Hesabımı Kalıcı Olarak Sil"</strong> butonuna basın ve onaylayın.<br><br>
+                <em>Bu işlem gerçekleştirildiğinde; kullanıcı profiliniz, authentication kaydınız, donör bilgileriniz ve sisteme kayıtlı tüm kişisel verileriniz <strong>geri döndürülemez şekilde anında silinir.</strong></em>
+            </div>
+
+            <p>
+                Uygulamaya erişiminizin olmadığı durumlarda, kayıtlı e-posta adresinizden <span class="contact-pill">empati.destek@gmail.com</span> adresine <em>"Hesap Silme Talebi"</em> başlıklı bir e-posta göndererek de hesabınızın ve tüm verilerinizin 24 saat içerisinde silinmesini talep edebilirsiniz.
+            </p>
+
+            <h2>6. Çocukların Gizliliği</h2>
+            <p>
+                EmPati, 13 yaşın altındaki çocuklara yönelik değildir ve bilerek 13 yaş altındaki bireylerden kişisel bilgi toplamaz. Bir ebeveyn veya vasinin izni olmaksızın bilgi toplandığı fark edilirse, bu veriler derhal sistemlerimizden imha edilir.
+            </p>
+
+            <h2>7. Politika Değişiklikleri</h2>
+            <p>
+                Bu Gizlilik Politikası zaman zaman güncellenebilir. Önemli bir değişiklik yapılması durumunda kullanıcılarımıza uygulama içi bildirimler veya web sitemiz üzerinden duyuru yapılacaktır.
+            </p>
+
+            <h2>8. İletişim ve Veri Sorumlusu</h2>
+            <p>
+                Gizlilik politikamız, kişisel verilerinizin işlenmesi veya veri silme taleplerinizle ilgili tüm soru ve önerileriniz için bizimle iletişime geçebilirsiniz:
+            </p>
+            <ul>
+                <li><strong>Geliştirici / Veri Sorumlusu:</strong> EmPati Topluluk Ekibi</li>
+                <li><strong>E-posta:</strong> <span class="contact-pill">empati.destek@gmail.com</span></li>
+                <li><strong>Web / Kaynak Kodu:</strong> <a href="https://github.com/Sait0671" target="_blank" style="color: var(--primary); font-weight: 600;">github.com/Sait0671</a></li>
+            </ul>
+
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 EmPati — Sokak Canları İçin Yardımlaşma Platformu. Tüm Hakları Saklıdır.
+    </footer>
+
+</body>
+</html>
