@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EmPati - Gizlilik Politikası ve Kullanıcı Sözleşmesi</title>
+    <title>EmPati - Privacy Policy & Terms of Service</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,7 +18,6 @@
             --card-bg: #FFFFFF;
             --border-color: #E2E8F0;
             --danger: #EF4444;
-            --danger-light: #FEE2E2;
         }
 
         * {
@@ -45,7 +44,7 @@
         }
 
         .header-content {
-            max-width: 800px;
+            max-width: 850px;
             margin: 0 auto;
         }
 
@@ -55,7 +54,7 @@
             gap: 8px;
             background: rgba(255, 255, 255, 0.15);
             backdrop-filter: blur(8px);
-            padding: 8px 18px;
+            padding: 8px 20px;
             border-radius: 9999px;
             font-size: 14px;
             font-weight: 700;
@@ -65,277 +64,307 @@
         }
 
         h1 {
-            font-size: 36px;
+            font-size: 34px;
             font-weight: 800;
             margin-bottom: 12px;
             letter-spacing: -0.5px;
         }
 
-        .effective-date {
+        .lang-switch {
+            display: inline-flex;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 4px;
+            border-radius: 12px;
+            margin-top: 20px;
+            gap: 6px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: #FFFFFF;
+            padding: 8px 18px;
+            border-radius: 8px;
             font-size: 14px;
-            color: #E6FFFA;
-            font-weight: 500;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn.active {
+            background: #FFFFFF;
+            color: var(--primary-dark);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
         }
 
         main {
-            max-width: 900px;
+            max-width: 920px;
             margin: -30px auto 60px;
             padding: 0 20px;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: #FFFFFF;
+            padding: 8px;
+            border-radius: 16px;
+            gap: 8px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+            border: 1px solid var(--border-color);
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 14px 20px;
+            text-align: center;
+            border: none;
+            background: transparent;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tab-btn.active {
+            background: var(--primary-light);
+            color: var(--primary-dark);
         }
 
         .content-card {
             background-color: var(--card-bg);
             border-radius: 24px;
-            padding: 40px;
-            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.03);
+            padding: 44px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
             border: 1px solid var(--border-color);
             margin-bottom: 24px;
         }
 
-        h2 {
-            font-size: 22px;
-            font-weight: 700;
+        .section-title {
+            font-size: 20px;
+            font-weight: 800;
             color: var(--text-dark);
-            margin-top: 32px;
-            margin-bottom: 14px;
+            margin: 32px 0 16px;
             display: flex;
             align-items: center;
             gap: 10px;
-            border-bottom: 2px solid var(--primary-light);
-            padding-bottom: 8px;
         }
 
-        h2:first-of-type {
+        .section-title:first-of-type {
             margin-top: 0;
         }
 
-        h3 {
-            font-size: 16px;
-            font-weight: 700;
-            color: var(--primary-dark);
-            margin-top: 20px;
-            margin-bottom: 8px;
-        }
-
-        p {
+        p, ul {
+            font-size: 15px;
             color: #334155;
             margin-bottom: 16px;
-            font-size: 15px;
         }
 
         ul {
-            margin-left: 20px;
-            margin-bottom: 18px;
-            color: #334155;
-            font-size: 15px;
+            padding-left: 24px;
         }
 
         li {
-            margin-bottom: 8px;
+            margin-bottom: 10px;
         }
 
-        .highlight-box {
-            background-color: var(--primary-light);
+        .badge-highlight {
+            background: #F1F5F9;
             border-left: 4px solid var(--primary);
             padding: 16px 20px;
             border-radius: 0 12px 12px 0;
             margin: 20px 0;
             font-size: 14px;
-            color: var(--primary-dark);
-            font-weight: 500;
         }
 
-        .danger-box {
-            background-color: var(--danger-light);
+        .badge-danger {
+            background: #FEF2F2;
             border-left: 4px solid var(--danger);
-            padding: 18px 20px;
+            padding: 16px 20px;
             border-radius: 0 12px 12px 0;
             margin: 20px 0;
             font-size: 14px;
             color: #991B1B;
         }
 
-        .data-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
-            font-size: 14px;
-        }
-
-        .data-table th, .data-table td {
-            border: 1px solid var(--border-color);
-            padding: 12px 14px;
-            text-align: left;
-        }
-
-        .data-table th {
-            background-color: #F1F5F9;
-            color: var(--text-dark);
-            font-weight: 700;
-        }
-
-        .data-table td {
-            color: #334155;
-        }
-
         footer {
             text-align: center;
-            padding: 40px 20px;
             color: var(--text-muted);
             font-size: 13px;
+            padding: 40px 20px;
             border-top: 1px solid var(--border-color);
-            background-color: #FFFFFF;
-        }
-
-        .contact-pill {
-            display: inline-block;
-            background: #F1F5F9;
-            color: var(--primary-dark);
-            padding: 4px 12px;
-            border-radius: 6px;
-            font-weight: 600;
-            font-family: monospace;
-        }
-
-        @media (max-width: 640px) {
-            header {
-                padding: 40px 16px;
-            }
-            h1 {
-                font-size: 26px;
-            }
-            .content-card {
-                padding: 24px 18px;
-                border-radius: 16px;
-            }
-            h2 {
-                font-size: 19px;
-            }
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <div class="header-content">
-            <div class="logo-badge">🐾 EmPati Mobil Uygulaması</div>
-            <h1>Gizlilik Politikası & Veri Güvenliği</h1>
-            <div class="effective-date">Son Güncelleme: 24 Ağustos 2026</div>
+<header>
+    <div class="header-content">
+        <div class="logo-badge">🐾 EmPati Community</div>
+        <h1 id="headerTitle">Privacy Policy & Terms of Service</h1>
+        <p id="headerSubtitle" style="color: #E6FFFA;">Google Play, GDPR, CCPA & KVKK Compliance Declaration</p>
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="setLanguage('en')">🇬🇧 English</button>
+            <button class="lang-btn" onclick="setLanguage('tr')">🇹🇷 Türkçe</button>
         </div>
-    </header>
+    </div>
+</header>
 
-    <main>
-        <div class="content-card">
+<main>
+    <div class="nav-tabs">
+        <button class="tab-btn active" id="tabPrivacyBtn" onclick="setTab('privacy')">🔒 Privacy Policy</button>
+        <button class="tab-btn" id="tabTermsBtn" onclick="setTab('terms')">⚖️ Terms of Service</button>
+    </div>
+
+    <!-- ENGLISH CONTENT -->
+    <div id="content_en">
+        <!-- Privacy Policy EN -->
+        <div id="privacy_en" class="content-card">
+            <h2 class="section-title">1. Overview & Data Controller</h2>
+            <p>EmPati Community ("We", "Our", or "the App") is an open volunteer initiative and mobile platform committed to stray and community animal welfare, feeding coordination, and neighborhood emergency care. We adhere to the highest global data privacy standards, including the <strong>European Union General Data Protection Regulation (GDPR)</strong>, the <strong>California Consumer Privacy Act (CCPA/CPRA)</strong>, and <strong>Google Play Developer Policies</strong>.</p>
             
-            <h2>1. Giriş ve Genel Bakış</h2>
-            <p>
-                <strong>EmPati</strong> ("Uygulama"), sokak canlarımızın beslenme, sağlık, acil kurtarma ve kan bağışı koordinasyonunu sağlamak amacıyla geliştirilmiş topluluk tabanlı bir mobil platformdur.
-            </p>
-            <p>
-                Gizliliğiniz bizim için en üst düzeyde öneme sahiptir. Bu Gizlilik Politikası belgesi; 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), Avrupa Birliği Genel Veri Koruma Yönetmeliği (GDPR) ve <strong>Google Play Geliştirici Programı Politikaları</strong> uyarınca hangi verileri topladığımızı, bu verilerin nasıl işlendiğini, kimlerle paylaşıldığını ve verileriniz üzerindeki haklarınızı açıklar.
-            </p>
-
-            <h2>2. Toplanan Veriler ve Kullanım Amaçları</h2>
-            <p>EmPati, uygulamanın temel işlevlerini kusursuz şekilde sunabilmek adına aşağıdaki verileri işler:</p>
-
-            <table class="data-table">
-                <thead>
-                    <tr>
-                        <th>Veri Türü</th>
-                        <th>Toplanma Amacı</th>
-                        <th>Zorunlu / İsteğe Bağlı</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Konum Verisi (Yaklaşık & Hassas)</strong></td>
-                        <td>Harita üzerinde en yakın besleme noktalarını, acil veteriner kliniklerini ve 10 km çaptaki acil kan/kurtarma çağrılarını listelemek.</td>
-                        <td>İsteğe Bağlı (Kullanıcı İznine Bağlı)</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Hesap & Profil Bilgisi (Ad, E-posta, Profil Fotoğrafı)</strong></td>
-                        <td>Kullanıcı oturumu açma, topluluk etkileşimleri, rozet/puan sistemi ve hesap güvenliğini sağlama.</td>
-                        <td>Zorunlu (Oturum açma için)</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Telefon Numarası</strong></td>
-                        <td>Yalnızca SMS doğrulama ve Pati Kan Bankası donör eşleşmelerinde acil iletişim kurulması.</td>
-                        <td>İsteğe Bağlı (Yalnızca Donör / SMS Doğrulamada)</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Kullanıcı İçeriği (Fotoğraflar & Açıklamalar)</strong></td>
-                        <td>Besleme noktaları, mama/su durumu raporlaması ve acil kurtarma odalarına görsel kanıt ekleme.</td>
-                        <td>İsteğe Bağlı</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Cihaz & Teşhis Bilgileri</strong></td>
-                        <td>Uygulama çökme raporları, performans analizleri ve hata ayıklama.</td>
-                        <td>Otomatik (Anonim)</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <div class="highlight-box">
-                🛡️ <strong>Konum Gizliliği Güvencesi:</strong> Kullanıcıların ev veya anlık kişisel adresleri asla diğer kullanıcılara açık olarak gösterilmez. Yalnızca kullanıcıların kamuya açık olarak eklediği "Sokak Besleme Noktaları" ve "Acil Kurtarma Çağrıları" haritada listelenir.
+            <div class="badge-highlight">
+                <strong>Zero-Monetization Commitment:</strong> We NEVER sell, rent, license, or monetize your personal information or GPS location data to third-party data brokers, marketers, or commercial advertisers.
             </div>
 
-            <h2>3. Üçüncü Taraf Hizmetleri ve SDK'lar</h2>
-            <p>Uygulamamız, güvenilir altyapı hizmetleri sunmak amacıyla sektör standardı üçüncü taraf servis sağlayıcıları ile entegre çalışmaktadır:</p>
+            <h2 class="section-title">2. Information We Collect & Device Permissions</h2>
             <ul>
-                <li><strong>Google Haritalar Platformu (Google Maps SDK):</strong> Harita arayüzü, rota planlama ve nöbetçi veteriner konumlarının görselleştirilmesi.</li>
-                <li><strong>Google Firebase Authentication:</strong> Güvenli e-posta ve şifreli kimlik doğrulama.</li>
-                <li><strong>Google Cloud Firestore & Cloud Storage:</strong> Nokta verileri, kullanıcı profilleri ve moderasyon onaylı fotoğrafların şifrelenmiş olarak barındırılması.</li>
-                <li><strong>Firebase Cloud Messaging (FCM):</strong> Bölgenizdeki acil mama, kurtarma ve kan arayışı bildirimlerinin iletilmesi.</li>
+                <li><strong>📍 GPS Location Data (Precise & Approximate):</strong> Accessed only while using the application to display nearby stray feeding bowls, coordinate walking routes, and locate 24/7 emergency veterinary clinics on your interactive map. Background location (if explicitly granted) is used strictly for geofence safety alerts when you enter areas with community danger reports.</li>
+                <li><strong>👤 Account Information:</strong> Your display name, email address, password hash, and city are authenticated and securely stored via Google Firebase Authentication and Google Cloud Firestore.</li>
+                <li><strong>📷 Camera & Gallery Access:</strong> Used solely when you choose to take or upload photos of feeding points, pet collar IDs, or municipal rabies tags to verify community feeding and help reunite lost pets.</li>
             </ul>
 
-            <h2>4. Veri Saklama ve Güvenlik</h2>
-            <p>
-                Kişisel verileriniz aktarım esnasında <strong>HTTPS / TLS 1.3</strong> protokolleri ve endüstri standardı modern şifreleme yöntemleriyle korunur. Veri tabanı erişimleri Firebase Güvenlik Kuralları ile sınırlandırılmış olup, yetkisiz erişimlere karşı sürekli denetlenmektedir.
-            </p>
+            <h2 class="section-title">3. Stray Animal Protection & Coordinates Obfuscation</h2>
+            <p>To prevent malicious individuals from tracking vulnerable street animals, puppies, or endangered colonies, EmPati enforces strict location privacy safeguards: new or unverified volunteer accounts only see approximate, offset coordinates until their trust level is verified by the community.</p>
 
-            <h2>5. Hesap ve Kişisel Verileri Kalıcı Silme (Google Play Zorunlu Şartı)</h2>
-            <p>
-                EmPati, kullanıcılarına verileri üzerinde tam kontrol hakkı tanır. Hesabınızı ve hesabınıza bağlı tüm verileri istediğiniz zaman kalıcı olarak silebilirsiniz.
-            </p>
-            
-            <div class="danger-box">
-                <strong>🗑️ Hesabınızı Uygulama İçinden Kalıcı Olarak Silme Adımları:</strong><br>
-                1. EmPati uygulamasını açın ve <strong>Profil</strong> sekmesine gidin.<br>
-                2. Sayfanın en alt kısmındaki <strong>Profili ve Tercihleri Düzenle</strong> butonuna tıklayın ve en alttaki <strong>Hesap Yönetimi</strong> alanına gelin.<br>
-                3. Kırmızı kutucuk içerisinde yer alan <strong>"Hesabımı Kalıcı Olarak Sil"</strong> butonuna basın ve onaylayın.<br><br>
-                <em>Bu işlem gerçekleştirildiğinde; kullanıcı profiliniz, authentication kaydınız, donör bilgileriniz ve sisteme kayıtlı tüm kişisel verileriniz <strong>geri döndürülemez şekilde anında silinir.</strong></em>
+            <h2 class="section-title">4. Third-Party Services & Security</h2>
+            <p>All data transmissions are encrypted using industry-standard TLS 1.3 and HTTPS protocols. We integrate reputable third-party infrastructure providers that comply with strict security requirements:</p>
+            <ul>
+                <li><strong>Google Cloud & Firebase:</strong> Encrypted cloud database and authentication infrastructure.</li>
+                <li><strong>Google AdMob:</strong> Privacy-compliant banner and interstitial advertisements in compliance with Google Play Families & User Data Policies.</li>
+            </ul>
+
+            <h2 class="section-title">5. Data Subject Rights & Permanent Account Deletion</h2>
+            <p>Under GDPR (Articles 15-22) and CCPA, you hold the absolute right to access, rectify, export, or permanently erase your personal data at any time.</p>
+            <div class="badge-highlight">
+                <strong>How to Delete Your Account:</strong> You can permanently delete your account, authentication records, and submitted data at any time directly in the app by going to <strong>Profile ➔ "Delete Account & Data"</strong>, or by emailing our data team at <strong>empati.app.destek@gmail.com</strong>.
             </div>
 
-            <p>
-                Uygulamaya erişiminizin olmadığı durumlarda, kayıtlı e-posta adresinizden <span class="contact-pill">empati.app.destek@gmail.com</span> adresine <em>"Hesap Silme Talebi"</em> başlıklı bir e-posta göndererek de hesabınızın ve tüm verilerinizin 24 saat içerisinde silinmesini talep edebilirsiniz.
-            </p>
+            <h2 class="section-title">6. Children's Privacy (COPPA)</h2>
+            <p>EmPati is not directed to children under the age of 13 (or 16 in the European Economic Area). We do not knowingly collect personal identifiable information from minors.</p>
 
-            <h2>6. Çocukların Gizliliği</h2>
-            <p>
-                EmPati, 13 yaşın altındaki çocuklara yönelik değildir ve bilerek 13 yaş altındaki bireylerden kişisel bilgi toplamaz. Bir ebeveyn veya vasinin izni olmaksızın bilgi toplandığı fark edilirse, bu veriler derhal sistemlerimizden imha edilir.
-            </p>
+            <h2 class="section-title">7. Contact Us</h2>
+            <p>For questions or requests regarding your data, contact our Data Protection team at: <a href="mailto:empati.app.destek@gmail.com" style="color: var(--primary); font-weight: 700;">empati.app.destek@gmail.com</a></p>
+        </div>
 
-            <h2>7. Politika Değişiklikleri</h2>
-            <p>
-                Bu Gizlilik Politikası zaman zaman güncellenebilir. Önemli bir değişiklik yapılması durumunda kullanıcılarımıza uygulama içi bildirimler veya web sitemiz üzerinden duyuru yapılacaktır.
-            </p>
+        <!-- Terms EN -->
+        <div id="terms_en" class="content-card" style="display: none;">
+            <h2 class="section-title">1. Animal Safety & Zero Tolerance for Harm</h2>
+            <div class="badge-danger">
+                <strong>Zero Harm Policy:</strong> Publishing deceptive coordinates, facilitating unauthorized animal collection/trapping, promoting dog fights, or disclosing locations for animal poisoning is strictly prohibited. Any violation results in immediate account ban and submission of evidence to law enforcement authorities.
+            </div>
 
-            <h2>8. İletişim ve Veri Sorumlusu</h2>
-            <p>
-                Gizlilik politikamız, kişisel verilerinizin işlenmesi veya veri silme taleplerinizle ilgili tüm soru ve önerileriniz için bizimle iletişime geçebilirsiniz:
-            </p>
+            <h2 class="section-title">2. Fair Play & Volunteer Paw Points</h2>
+            <p>Paw Points, volunteer badges, and leaderboard rankings are intended solely for neighborhood solidarity and stray care encouragement. Falsifying GPS locations, uploading duplicate or stock feeding photos, or attempting point manipulation will result in point forfeiture and account suspension.</p>
+
+            <h2 class="section-title">3. Veterinary & Emergency Medical Disclaimer</h2>
+            <p>Emergency vet directories, blood donor listings, and first aid tips provided in EmPati are for voluntary informational coordination only. EmPati is not a veterinary hospital and does not provide clinical diagnosis or emergency guarantees. Always contact certified veterinarians in life-threatening situations.</p>
+        </div>
+    </div>
+
+    <!-- TURKISH CONTENT -->
+    <div id="content_tr" style="display: none;">
+        <!-- Privacy Policy TR -->
+        <div id="privacy_tr" class="content-card">
+            <h2 class="section-title">1. Genel Bakış ve Veri Sorumlusu</h2>
+            <p>EmPati Topluluğu ("Biz" veya "Uygulama"), sokak hayvanlarının beslenmesi, bakımı ve acil kurtarma koordinasyonu için kurulmuş gönüllü bir mobil platformdur. Kişisel verilerinizin korunmasına en üst düzeyde önem veriyor; <strong>KVKK (6698 Sayılı Kanun)</strong>, <strong>Avrupa Birliği GDPR</strong> ve <strong>Google Play Geliştirici Politikaları</strong>'na tam uyum sağlıyoruz.</p>
+            
+            <div class="badge-highlight">
+                <strong>Veri Satışı Yapılmaz:</strong> Konum verileriniz ve kişisel bilgileriniz asla 3. şahıslara satılmaz, kiralanmaz veya ticari amaçlarla paylaşılmaz.
+            </div>
+
+            <h2 class="section-title">2. Toplanan Veriler ve Cihaz İzinleri</h2>
             <ul>
-                <li><strong>Geliştirici / Veri Sorumlusu:</strong> EmPati Topluluk Ekibi</li>
-                <li><strong>E-posta:</strong> <span class="contact-pill">empati.app.destek@gmail.com</span></li>
-                <li><strong>Web / Kaynak Kodu:</strong> <a href="https://github.com/Sait0671" target="_blank" style="color: var(--primary); font-weight: 600;">github.com/Sait0671</a></li>
+                <li><strong>📍 GPS Konum Bilgisi (Yaklaşık ve Hassas):</strong> Harita üzerinde yakındaki besleme noktalarını, akıllı yürüyüş rotalarını ve nöbetçi veteriner kliniklerini gösterebilmek için kullanılır. Arka plan konumu (izin verilirse) sadece tehlike bölgesi yakınlık uyarıları için kullanılır.</li>
+                <li><strong>👤 Hesap ve Kimlik Bilgileri:</strong> Ad Soyad, E-posta adresi ve şifreniz Google Firebase altyapısında güvenle şifrelenerek tutulur.</li>
+                <li><strong>📷 Kamera ve Galeri Erişimi:</strong> Besleme noktası eklerken, mama koyma onayında veya küpe/tasma tarayıcısında fotoğraf çekmek için kullanılır.</li>
             </ul>
 
-        </div>
-    </main>
+            <h2 class="section-title">3. Canların Güvenliği ve Konum Maskeleme</h2>
+            <p>Kötü niyetli kişilerin sokak hayvanlarına ve yavru canlara zarar vermesini engellemek amacıyla yeni veya güven seviyesi tamamlanmamış hesaplara hassas koordinatlar yerine yaklaşık konum gösterilir.</p>
 
-    <footer>
-        &copy; 2026 EmPati — Sokak Canları İçin Yardımlaşma Platformu. Tüm Hakları Saklıdır.
-    </footer>
+            <h2 class="section-title">4. Hesap ve Veri Silme Hakkı (KVKK Md. 11 & GDPR)</h2>
+            <div class="badge-highlight">
+                <strong>Hesabınızı Nasıl Silebilirsiniz:</strong> Dilediğiniz zaman uygulama içinde <strong>Profil ➔ "Hesabımı ve Verilerimi Sil"</strong> butonuna dokunarak hesabınızı ve tüm verilerinizi kalıcı olarak silebilirsiniz. Alternatif olarak <strong>empati.app.destek@gmail.com</strong> adresine talepte bulunabilirsiniz.
+            </div>
+
+            <h2 class="section-title">5. İletişim</h2>
+            <p>Sorularınız ve veri talepleriniz için: <a href="mailto:empati.app.destek@gmail.com" style="color: var(--primary); font-weight: 700;">empati.app.destek@gmail.com</a></p>
+        </div>
+
+        <!-- Terms TR -->
+        <div id="terms_tr" class="content-card" style="display: none;">
+            <h2 class="section-title">1. Sokak Canlarının Güvenliği İlkesi</h2>
+            <div class="badge-danger">
+                Sokak hayvanlarını tehlikeye atacak, zehirleme veya toplama amaçlı istismara yol açabilecek hiçbir asılsız veya yanıltıcı bilgi paylaşılamaz. Kötü niyetli davranışlarda bulunan hesaplar derhal engellenir ve yasal mercilere bildirilir.
+            </div>
+
+            <h2 class="section-title">2. Besleme Puanları ve Rozetler</h2>
+            <p>Pati puanları yalnızca mahalle dayanışmasını teşvik amacıyla sunulmaktadır. Hileli puan kazanımı veya sahte fotoğraf yüklenmesi durumunda moderatörler puanları geri alma ve hesabı askıya alma yetkisine sahiptir.</p>
+
+            <h2 class="section-title">3. Veteriner ve Acil Durum Sorumluluk Reddi</h2>
+            <p>Nöbetçi veteriner ve kan donörü bilgileri gönüllü dayanışma amaçlıdır. EmPati kliniklerin tıbbi müdahalelerinden doğrudan sorumlu tutulamaz; acil durumlarda kliniğin doğrudan aranması önerilir.</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 EmPati Topluluğu. Bir kap mama, bin can sevgi. 🐾</p>
+</footer>
+
+<script>
+    let currentLang = 'en';
+    let currentTab = 'privacy';
+
+    function setLanguage(lang) {
+        currentLang = lang;
+        document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+        if (lang === 'en') {
+            event.target.classList.add('active');
+            document.getElementById('headerTitle').innerText = 'Privacy Policy & Terms of Service';
+            document.getElementById('headerSubtitle').innerText = 'Google Play, GDPR, CCPA & KVKK Compliance Declaration';
+            document.getElementById('tabPrivacyBtn').innerText = '🔒 Privacy Policy';
+            document.getElementById('tabTermsBtn').innerText = '⚖️ Terms of Service';
+            document.getElementById('content_en').style.display = 'block';
+            document.getElementById('content_tr').style.display = 'none';
+        } else {
+            event.target.classList.add('active');
+            document.getElementById('headerTitle').innerText = 'Gizlilik Politikası ve Kullanıcı Sözleşmesi';
+            document.getElementById('headerSubtitle').innerText = 'Google Play, KVKK, GDPR ve Güvenlik Beyanı';
+            document.getElementById('tabPrivacyBtn').innerText = '🔒 Gizlilik Politikası';
+            document.getElementById('tabTermsBtn').innerText = '⚖️ Kullanım Koşulları';
+            document.getElementById('content_en').style.display = 'none';
+            document.getElementById('content_tr').style.display = 'block';
+        }
+        updateTabViews();
+    }
+
+    function setTab(tab) {
+        currentTab = tab;
+        document.getElementById('tabPrivacyBtn').classList.toggle('active', tab === 'privacy');
+        document.getElementById('tabTermsBtn').classList.toggle('active', tab === 'terms');
+        updateTabViews();
+    }
+
+    function updateTabViews() {
+        document.getElementById('privacy_en').style.display = (currentTab === 'privacy') ? 'block' : 'none';
+        document.getElementById('terms_en').style.display = (currentTab === 'terms') ? 'block' : 'none';
+        document.getElementById('privacy_tr').style.display = (currentTab === 'privacy') ? 'block' : 'none';
+        document.getElementById('terms_tr').style.display = (currentTab === 'terms') ? 'block' : 'none';
+    }
+</script>
 
 </body>
 </html>
